@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="520" viewBox="0 0 840 520">
+	<rect width="840" height="520" fill="#172521" />
+	<path d="M80 132H760M80 388H760" stroke="#bca77d" stroke-opacity=".35" />
+	<text
+		x="420"
+		y="285"
+		text-anchor="middle"
+		fill="#f5eddc"
+		font-family="Georgia, 'Times New Roman', serif"
+		font-size="112"
+		letter-spacing="-3"
+	>
+		History
+	</text>
+	<path d="M420 116V148M420 372V404" stroke="#bca77d" stroke-width="2" />
+</svg>
